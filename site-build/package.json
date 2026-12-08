@@ -19,6 +19,7 @@
     "@fontsource/anton": "^5.3.1",
     "@fontsource/kaushan-script": "^5.3.1",
     "@fontsource/nunito-sans": "^5.3.1",
+    "mediabunny": "^1.66.5",
     "playwright-core": "^1.65.2"
   }
 }

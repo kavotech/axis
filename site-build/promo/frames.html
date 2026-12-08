@@ -1,0 +1,8 @@
+<!doctype html><body style="margin:0"><script>
+// contact sheet: ?src=&step=&name=  one labelled thumbnail every <step> seconds
+(async()=>{const q=new URLSearchParams(location.search);const v=document.createElement('video');v.src=q.get('src');v.muted=true;v.preload='auto';
+await new Promise(r=>v.onloadedmetadata=r);const step=+q.get('step')||3,n=Math.floor(v.duration/step),W=320,H=Math.round(W*v.videoHeight/v.videoWidth),cols=8,rows=Math.ceil(n/cols);
+const c=document.createElement('canvas');c.width=cols*W;c.height=rows*H;const g=c.getContext('2d');g.font='bold 22px Arial';
+for(let i=0;i<n;i++){v.currentTime=i*step+0.5;await new Promise(r=>v.onseeked=r);const x=(i%cols)*W,y=Math.floor(i/cols)*H;g.drawImage(v,x,y,W,H);g.fillStyle='#000';g.fillRect(x,y,62,28);g.fillStyle='#ff0';g.fillText(String(i*step),x+4,y+22);}
+const b=await new Promise(r=>c.toBlob(r,'image/jpeg',.8));await fetch('/save/'+q.get('name'),{method:'POST',body:b});window.__done={n}})();
+</script>

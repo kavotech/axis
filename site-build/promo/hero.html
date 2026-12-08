@@ -1,0 +1,34 @@
+<!doctype html><body style="margin:0;background:#000"><canvas id="c" width="640" height="360"></canvas>
+<script type="module">
+// Short seamless hero loop from clean shots of the supplied film (no titles, logos or credits).
+// Segments overlap by X seconds and cross-fade; the last one fades into the first, so the loop has no seam.
+import { encoder, save } from './enc.js';
+const SRC = '/assets/video/axis-hero-full.mp4';
+const STARTS = [66, 120, 174, 180.5, 204, 222];
+const D = 4, X = 0.8, FPS = 30, N = STARTS.length, L = N * (D - X);
+const c = document.getElementById('c'), g = c.getContext('2d');
+const vids = await Promise.all(STARTS.map(() => new Promise((r) => { const v = document.createElement('video'); v.muted = true; v.preload = 'auto'; v.src = SRC; v.onloadeddata = () => r(v); })));
+const seek = (v, t) => new Promise((r) => { if (Math.abs(v.currentTime - t) < 1e-3) return r(); v.onseeked = () => r(); v.currentTime = t; });
+const enc = await encoder(c, { fps: FPS, bitrate: 1.1e6, keyFrameInterval: 2 });
+const frames = Math.round(L * FPS);
+for (let i = 0; i < frames; i++) {
+  const T = i / FPS, layers = [];
+  for (let k = 0; k < N; k++) {
+    let local = T - k * (D - X);
+    if (local < 0) local += L;
+    if (local < D) layers.push({ k, local });
+  }
+  layers.sort((a, b) => b.local - a.local); // older segment first, the one fading in on top
+  g.globalAlpha = 1; g.fillStyle = '#000'; g.fillRect(0, 0, 640, 360);
+  for (const { k, local } of layers) {
+    await seek(vids[k], STARTS[k] + local);
+    g.globalAlpha = local < X && layers.length > 1 ? local / X : 1;
+    g.drawImage(vids[k], 0, 0, 640, 360);
+  }
+  if (i === Math.round(0.9 * FPS)) await save(c, 'hero-loop-poster.jpg', 'image/jpeg', 0.82);
+  await enc.add(i);
+  if (i % 90 === 0) console.log('frame', i, '/', frames);
+}
+const size = await enc.finish('hero-loop.mp4');
+window.__done = { frames, seconds: L, size };
+</script>

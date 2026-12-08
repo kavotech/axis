@@ -137,3 +137,23 @@
     img.addEventListener('error', done, { once: true });
   });
 })();
+
+/* Reading progress line under the header, and a back-to-top button after the first screen */
+(function () {
+  var bar = document.createElement('div'); bar.className = 'axis-progress'; bar.setAttribute('aria-hidden', 'true');
+  var top = document.createElement('button'); top.type = 'button'; top.className = 'axis-top'; top.setAttribute('aria-label', 'Back to top');
+  top.innerHTML = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  document.body.appendChild(bar); document.body.appendChild(top);
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  top.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' }); });
+  var ticking = false;
+  function update() {
+    ticking = false;
+    var h = document.documentElement.scrollHeight - window.innerHeight, y = window.scrollY || 0;
+    bar.style.transform = 'scaleX(' + (h > 0 ? Math.min(1, y / h) : 0) + ')';
+    top.classList.toggle('is-shown', y > window.innerHeight * 0.9);
+  }
+  window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+  window.addEventListener('resize', update);
+  update();
+})();

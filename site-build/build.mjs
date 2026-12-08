@@ -251,8 +251,8 @@ if (!REF) {
   fs.copyFileSync(path.join(TOOLS, 'prototype-overrides.css'), path.join(DST, 'dist', 'prototype-overrides.css'));
   fs.copyFileSync(path.join(TOOLS, 'prototype.js'), path.join(DST, 'dist', 'prototype.js'));
   fs.mkdirSync(path.join(DST, 'dist', 'video'), { recursive: true });
-  fs.copyFileSync(path.join(TOOLS, 'assets', 'video', 'axis-hero.mp4'), path.join(DST, 'dist', 'video', 'axis-hero.mp4'));
-  fs.copyFileSync(path.join(TOOLS, 'assets', 'video', 'axis-hero-poster.jpg'), path.join(DST, 'dist', 'video', 'hero-poster.jpg'));
+  fs.copyFileSync(path.join(TOOLS, 'assets', 'video', 'axis-hero-loop.mp4'), path.join(DST, 'dist', 'video', 'axis-hero-loop.mp4'));
+  fs.copyFileSync(path.join(TOOLS, 'assets', 'video', 'axis-hero-loop-poster.jpg'), path.join(DST, 'dist', 'video', 'hero-loop-poster.jpg'));
   fs.mkdirSync(path.join(DST, 'dist', 'products'), { recursive: true });
   for (const f of fs.readdirSync(path.join(TOOLS, 'assets', 'products'))) if (f.endsWith('.jpg')) fs.copyFileSync(path.join(TOOLS, 'assets', 'products', f), path.join(DST, 'dist', 'products', f));
   fs.mkdirSync(path.join(DST, 'dist', 'images'), { recursive: true });

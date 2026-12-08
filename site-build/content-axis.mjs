@@ -774,10 +774,10 @@ function enhancements($) {
   // logo-free hero video (Pexels, free licence) in place of the branded original, as on the Punjab site
   const $hero = $('video').filter((_, v) => $(v).find('source[src*="natures-pride-video"]').length || /natures-pride-video/.test($(v).attr('src') || ''));
   if ($hero.length) {
-    $hero.removeAttr('src').attr('poster', '/dist/video/hero-poster.jpg').attr('preload', 'metadata');
+    $hero.removeAttr('src').attr('poster', '/dist/video/hero-loop-poster.jpg').attr('preload', 'metadata');
     // Axis hero video (supplied by Axis Agro); metadata only up front, the browser streams the rest
-    $hero.html('\n<source src="/dist/video/axis-hero.mp4" type="video/mp4">\n');
-    $('head').prepend('\n    <link rel="preload" as="image" href="/dist/video/hero-poster.jpg" fetchpriority="high">');
+    $hero.html('\n<source src="/dist/video/axis-hero-loop.mp4" type="video/mp4">\n');
+    $('head').prepend('\n    <link rel="preload" as="image" href="/dist/video/hero-loop-poster.jpg" fetchpriority="high">');
   }
   // fonts used above the fold start downloading immediately
   $('head').prepend(FONT_PRELOAD.map((f) => `\n    <link rel="preload" as="font" type="font/woff2" href="/dist/fonts/${f}" crossorigin>`).join(''));
