@@ -7,7 +7,8 @@ import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
   title: "Contact Us — Speak to Our Trading Team",
-  description: "Contact Axis Agro International Ltd by email, phone or our enquiry form about fresh produce, coffee, cocoa and commodity supply.",
+  description:
+    "Contact Axis Agro International Ltd by email, phone or our enquiry form about fresh produce, coffee, cocoa and commodity supply.",
   path: "/contact",
   image: "/images/axis-mango-cartons.webp",
 });
@@ -38,8 +39,8 @@ export default function ContactPage() {
           </p>,
           <p key="b">
             T <a href={`tel:${SITE.phoneHref}`}>{SITE.phone}</a>
-            <br />
-            E <a href={`mailto:${SITE.emails.general}`}>{SITE.emails.general}</a>
+            <br />E{" "}
+            <a href={`mailto:${SITE.emails.general}`}>{SITE.emails.general}</a>
             <br />
             WhatsApp {SITE.phone}
           </p>,
@@ -51,36 +52,47 @@ export default function ContactPage() {
         ]}
       />
 
-      <Band icon="mail" className="band--home" sub="Send a message below, or use the quotation form for detailed requirements">
+      <Band
+        icon="mail"
+        className="band--home"
+        sub="Send a message below, or use the quotation form for detailed requirements"
+      >
         &lsquo;Let&rsquo;s start the conversation&rsquo;
       </Band>
 
       <section className="section" style={{ paddingBottom: 0 }}>
         <div className="wrap">
-          <h2 className="section-title section-title--center">Contact directory</h2>
-          <p className="center-text">Choose the mailbox that best fits your enquiry. Telephone: {SITE.phone}.</p>
+          <h2 className="section-title section-title--center">
+            Contact directory
+          </h2>
+          <p className="center-text">
+            Choose the mailbox that best fits your enquiry. Telephone:{" "}
+            {SITE.phone}.
+          </p>
         </div>
       </section>
       <Special kind="directory" />
 
       <section style={{ paddingTop: 30 }}>
-        <details className="acc-row" open>
-          <summary className="wrap">Directors</summary>
-          <div className="wrap acc-row__body">
-            <div className="people">
-              {SITE.directors.map((d) => (
-                <div className="person" key={d.name}>
-                  <div className="person__photo" aria-hidden="true">
-                    {initials(d.name)}
+        {SITE.directors.length > 0 && (
+          <details className="acc-row" open>
+            <summary className="wrap">Directors</summary>
+            <div className="wrap acc-row__body">
+              <div className="people">
+                {SITE.directors.map((d) => (
+                  <div className="person" key={d.name}>
+                    <div className="person__photo" aria-hidden="true">
+                      {initials(d.name)}
+                    </div>
+                    <h3>{d.name}</h3>
+                    <p className="muted">{d.role}</p>
+                    <p>{d.bio}</p>
                   </div>
-                  <h3>{d.name}</h3>
-                  <p className="muted">{d.role}</p>
-                  <p>{d.bio}</p>
-                </div>
-              ))}
+                ))}
+              </div>
             </div>
-          </div>
-        </details>
+          </details>
+        )}
         <details className="acc-row" open>
           <summary className="wrap">Send us a message</summary>
           <div className="wrap acc-row__body">
@@ -90,7 +102,11 @@ export default function ContactPage() {
         <details className="acc-row">
           <summary className="wrap">Quotations &amp; product enquiries</summary>
           <div className="wrap acc-row__body">
-            <p>For pricing and availability, our quotation form captures product, grade, volume, packaging, freight and documentation requirements in one enquiry.</p>
+            <p>
+              For pricing and availability, our quotation form captures product,
+              grade, volume, packaging, freight and documentation requirements
+              in one enquiry.
+            </p>
             <Link href="/get-a-quote" className="btn">
               Request a quote
             </Link>
@@ -100,8 +116,10 @@ export default function ContactPage() {
           <summary className="wrap">Suppliers &amp; sourcing partners</summary>
           <div className="wrap acc-row__body">
             <p>
-              Producers, cooperatives and processors in East Africa interested in supplying international markets can write to <a href={`mailto:${SITE.email}`}>{SITE.email}</a> with details of their
-              products, volumes and certifications.
+              Producers, cooperatives and processors in East Africa interested
+              in supplying international markets can write to{" "}
+              <a href={`mailto:${SITE.email}`}>{SITE.email}</a> with details of
+              their products, volumes and certifications.
             </p>
           </div>
         </details>
@@ -109,13 +127,22 @@ export default function ContactPage() {
           <summary className="wrap">Logistics &amp; documentation</summary>
           <div className="wrap acc-row__body">
             <p>
-              Questions about an existing shipment, documents or delivery? Email <a href={`mailto:${SITE.email}`}>{SITE.email}</a> with your enquiry reference, or call {SITE.phone}.
+              Questions about an existing shipment, documents or delivery? Email{" "}
+              <a href={`mailto:${SITE.email}`}>{SITE.email}</a> with your
+              enquiry reference, or call {SITE.phone}.
             </p>
           </div>
         </details>
       </section>
 
-      <JsonLd data={{ "@context": "https://schema.org", "@type": "ContactPage", url: `${SITE.url}/contact`, mainEntity: { "@id": `${SITE.url}/#organization` } }} />
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "ContactPage",
+          url: `${SITE.url}/contact`,
+          mainEntity: { "@id": `${SITE.url}/#organization` },
+        }}
+      />
     </div>
   );
 }

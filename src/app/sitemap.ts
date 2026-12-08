@@ -3,7 +3,7 @@ import { CATEGORIES } from "@/data/categories";
 import { INSIGHTS } from "@/data/content";
 import { INFO_PAGES } from "@/data/pages";
 import { PRODUCTS } from "@/data/products";
-import { LEADERS, SITE } from "@/data/site";
+import { LEADERS, SHOW_LEADERSHIP, SITE } from "@/data/site";
 
 /**
  * When each group of pages last changed meaningfully. Search engines only trust
@@ -41,7 +41,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...CATEGORIES.flatMap((c) => c.subcategories.map((sc) => page(`/products/${c.slug}/${sc.slug}`, 0.75, catalogue))),
     ...PRODUCTS.map((p) => page(`/products/${p.slug}`, 0.7, catalogue, "monthly", p.image)),
     ...INFO_PAGES.map((p) => page(p.path, 0.6, company, "monthly", p.image)),
-    page("/company/directors", 0.7, directors, "monthly", LEADERS.map((l) => l.photo)),
+    ...(SHOW_LEADERSHIP ? [page("/company/directors", 0.7, directors, "monthly", LEADERS.map((l) => l.photo))] : []),
     ...LEADERS.map((l) => page(`/company/directors/${l.slug}`, 0.6, directors, "monthly", l.photo)),
     page("/about", 0.7, company),
     page("/services", 0.7, company),

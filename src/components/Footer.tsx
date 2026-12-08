@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { CATEGORIES } from "@/data/categories";
-import { SHOW_FOUNDER, SITE } from "@/data/site";
+import { SHOW_FOUNDER, SHOW_LEADERSHIP, SITE } from "@/data/site";
 import { CookieSettingsButton } from "./CookieConsent";
 import { Icon } from "./Icon";
 
@@ -11,7 +11,7 @@ const COLS: { title: string; links: [string, string][] }[] = [
     links: [
       ["About Axis Agro", "/about"],
       ["Our Story", "/company/our-story"],
-      ["Our Directors", "/company/directors"],
+      ...(SHOW_LEADERSHIP ? ([["Our Directors", "/company/directors"]] as [string, string][]) : []),
       ["Our Values", "/company/our-values"],
       ["Our Network", "/company/our-network"],
       ["Sustainability", "/sustainability"],

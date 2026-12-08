@@ -122,9 +122,12 @@ const ALL_LEADERS: Leader[] = [
  * Leaders temporarily hidden from the whole website (pages, footer, contact
  * directory, sitemap). Remove a slug from this list to show that person again.
  */
-export const HIDDEN_LEADERS: string[] = ["oliver-alinaitwe"];
+export const HIDDEN_LEADERS: string[] = ["oliver-alinaitwe", "micah-bamutura"];
 
 export const LEADERS: Leader[] = ALL_LEADERS.filter((l) => !HIDDEN_LEADERS.includes(l.slug));
+
+/** False when every leader is hidden: the directors page, its links and leadership sections disappear. */
+export const SHOW_LEADERSHIP = LEADERS.length > 0;
 
 /** Whether the Founder (Oliver) and his contact details are shown. */
 export const SHOW_FOUNDER = LEADERS.some((l) => l.slug === "oliver-alinaitwe");
@@ -184,7 +187,7 @@ export const NAV: NavItem[] = [
     children: [
       { label: "About Axis Agro", href: "/about" },
       { label: "Our Story", href: "/company/our-story" },
-      { label: "Our Directors", href: "/company/directors" },
+      ...(SHOW_LEADERSHIP ? [{ label: "Our Directors", href: "/company/directors" }] : []),
       { label: "Our Values", href: "/company/our-values" },
       { label: "Our Network", href: "/company/our-network" },
       { label: "Why Axis Agro", href: "/company/why-axis-agro" },

@@ -4,7 +4,7 @@ import { Icon, type IconName } from "@/components/Icon";
 import { AboutExtras } from "@/components/PageExtras";
 import { Band, PageTop, Reveal } from "@/components/ui";
 import { VALUES } from "@/data/content";
-import { SITE } from "@/data/site";
+import { SHOW_LEADERSHIP, SITE } from "@/data/site";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
@@ -37,7 +37,7 @@ export default function AboutPage() {
               and East Africa.
             </p>
             <Link href="/contact" className="btn">
-              Meet the directors
+              {SHOW_LEADERSHIP ? "Meet the directors" : "Contact our team"}
             </Link>
           </>
         }
