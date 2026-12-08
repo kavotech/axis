@@ -1,0 +1,307 @@
+1. Fresh fruits
+Product	Varieties and types
+Avocados	Hass, Fuerte, Jumbo, Pinkerton, Reed, local green-skin
+Pineapples	Smooth Cayenne, MD2 Golden, Queen, Sugarloaf
+Mangoes	Apple, Kent, Keitt, Tommy Atkins, Haden, Zillate, Ddoodo, local baby mango
+Apple bananas	Sukali Ndiizi, small sweet bananas
+Dessert bananas	Cavendish, Gros Michel (Bogoya), red bananas
+Passion fruits	Purple, yellow, sweet granadilla
+Papayas	Solo, Sunrise, Red Lady, Mountain papaya
+Jackfruit	Yellow-fleshed, orange-fleshed, white-fleshed, young green jackfruit
+Watermelons	Crimson Sweet, Sugar Baby, Charleston Grey, seedless
+Guavas	Pink, white, strawberry guava
+Oranges	Valencia, Navel, local sweet oranges
+Lemons	Eureka, Lisbon, local lemons
+Limes	Persian, Key lime
+Mandarins	Tangerines, Clementines
+Grapefruit	White, pink, red
+Tree tomatoes	Red and yellow tamarillo
+Cape gooseberries	Golden berries, Physalis
+Dragon fruits	White-fleshed, red-fleshed
+Tamarind	Sweet, sour
+Soursop	Fresh soursop
+Melons	Honeydew, cantaloupe
+
+2. Fresh vegetables
+Product	Varieties and types
+Hot peppers	Scotch Bonnet, Habanero, African Bird's Eye, Bullet, Cayenne, Jalapeño
+Bell peppers	Green, red, yellow, orange
+French beans	Extra fine, fine, Bobby beans
+Green peas	Garden peas, snow peas, sugar snap peas
+Okra	Green, red, Indian okra, baby okra
+Eggplants	Purple aubergine, white garden eggs, green garden eggs, baby aubergine
+Tomatoes	Roma, cherry, plum, beefsteak
+Cucumbers	English, local, mini cucumbers
+Courgettes	Green, yellow, baby courgettes
+Pumpkins	Local green, yellow, Crown Prince
+Butternut squash	Standard, baby butternut
+Cabbages	Green, red, Savoy, Chinese
+Lettuce	Iceberg, Romaine, Butterhead, Lollo Rosso
+Cauliflower	White, purple
+Broccoli	Standard broccoli, tenderstem-type broccoli
+Onions	Red, white, yellow, spring onions
+Garlic	White, purple
+Leeks	Standard, baby leeks
+Carrots	Orange, baby carrots
+Bitter gourd	Karela, green bitter melon
+Bottle gourd	Dudhi, Lauki
+Ivy gourd	Tindora
+Ridge gourd	Turai
+Hyacinth beans	Valour, Papdi
+Long beans	Yardlong beans, green and purple
+
+3. African traditional produce, roots and tubers
+Product	Varieties and types
+Matooke	Nakitembe, Kibuzi, Mbwazirume, Nakabululu and other East African highland cooking bananas
+Plantains	Green plantain, ripe plantain, Gonja
+Sweet potatoes	Red-skinned, white-skinned, white-fleshed, yellow-fleshed, orange-fleshed, purple-fleshed
+Cassava	Sweet cassava, white-fleshed, yellow-fleshed
+Yams	White yam, yellow yam, water yam
+Cocoyams	White and red cocoyam
+Taro	Dasheen, Eddoe
+Irish potatoes	Victoria, Rwangume, Kinigi, local white and red potatoes
+Arrowroots	Fresh arrowroots
+Sugarcane	Red, purple, green, peeled sugarcane
+
+4. Leafy vegetables
+Product	Varieties and types
+Amaranth (Doodo)	Green, red
+Sukuma Wiki	Collard greens, African kale
+Spinach	Baby spinach, mature spinach
+African nightshade	Nakati, black nightshade
+Spider plant	Jobyo
+Cassava leaves	Fresh, frozen, dried
+Pumpkin leaves	Fresh, dried
+Sweet potato leaves	Green leafy varieties
+Cowpea leaves	Fresh, dried
+Moringa leaves	Fresh, dried, powdered
+Banana leaves	Fresh, frozen
+Coffee leaves	Robusta, Arabica — subject to intended use and destination requirements
+
+5. Coffee
+Product	Varieties, grades and types
+Natural Robusta	Screen 19, 18, 17, 16, 15, 14, 12
+Washed Robusta	Screen 18, 17, 15, WUR
+Robusta FAQ	Fair Average Quality
+Robusta undergrades	BHP, broken beans, black beans, buyer-specified grades
+Fully Washed Arabica	AAA (buyer-specified), AA, AB, A, B, C
+Bugisu Arabica	AA, A, AB, B, C, PB, E
+WUGAR	Washed Uganda Arabica — A, B, C
+DRUGAR	Natural Dry Uganda Arabica — A, B, C
+Rwenzori Arabica	Natural, fully washed, honey processed
+Specialty Arabica	SL14, SL28, SL34, Bourbon, Typica
+Fine Robusta	Specialty-grade Robusta
+Parchment coffee	Arabica and Robusta
+Roasted coffee	Light, medium and dark roast
+Ground coffee	Fine, medium and coarse
+Coffee blends	Pure Arabica, pure Robusta, customised blends
+Instant coffee	Spray-dried, freeze-dried
+Cascara	Dried coffee cherry husks
+Note	Ugandan coffee grades are based on recognised export classifications, with additional specialty grades available according to buyer specifications.
+
+6. Cocoa and cocoa products
+Product	Varieties and types
+Cocoa beans	Forastero, Trinitario, Criollo — subject to origin verification
+Fermented cocoa beans	Fully fermented, partially fermented
+Dried cocoa beans	Premium, standard, bulk industrial
+Cocoa nibs	Raw, roasted
+Cocoa powder	Natural, alkalised
+Cocoa butter	Natural, deodorised
+Cocoa liquor	Cocoa mass, cocoa paste
+Cocoa shells	Industrial and approved food-processing grades
+
+7. Herbs and spices
+Product	Varieties and types
+Vanilla	Vanilla Planifolia, Grade A gourmet, Grade B extraction
+Ginger	Fresh white, yellow, dried, sliced, powdered
+Turmeric	Fresh, dried fingers, powdered
+Black pepper	Whole, crushed, ground
+White pepper	Whole, ground
+Cardamom	Green, black
+Cinnamon	Ceylon, Cassia
+Cloves	Whole, ground
+Chillies	Fresh, whole dried, flakes, powdered
+Paprika	Sweet, hot, smoked
+Basil	Sweet basil, Thai basil, purple basil
+Mint	Peppermint, spearmint
+Rosemary	Fresh, dried
+Thyme	Fresh, dried
+Parsley	Flat-leaf, curly
+Coriander	Fresh leaves, seeds, ground
+Lemongrass	Fresh, dried, powdered
+Curry leaves	Fresh, dried
+Oregano	Fresh, dried
+Dill	Fresh, dried
+Fennel	Leaves, seeds
+Hibiscus	Red and white dried flowers
+Bay leaves	Whole, dried
+
+8. Grains and cereals
+Product	Varieties and types
+Maize	White, yellow, sweetcorn, popcorn
+Rice	Basmati-type, Supa, NERICA, aromatic, long-grain, short-grain
+Sorghum	White, red, brown
+Millet	Pearl millet, finger millet
+Wheat	Hard wheat, soft wheat
+Barley	Food-grade, malting-grade
+Amaranth grain	White, golden, red
+Oats	Whole grain, rolled oats
+
+9. Beans, legumes and pulses
+Product	Varieties and types
+Kidney beans	Dark red, light red, white
+Sugar beans	Speckled, red speckled
+Black beans	Black turtle beans
+White beans	Navy, cannellini, butter beans
+Yellow beans	Yellow kidney beans, local yellow beans
+Rosecoco beans	Red speckled Rosecoco
+Pinto beans	Brown speckled
+Mung beans	Green grams, whole, split
+Cowpeas	Black-eyed peas, white, brown, red
+Pigeon peas	White, red, whole, split
+Chickpeas	Kabuli, Desi
+Lentils	Red, green, brown, yellow
+Soybeans	Yellow, black
+Bambara groundnuts	White, red, brown, speckled
+Field peas	Green, yellow
+Fava beans	Whole, split
+
+10. Oilseeds
+Product	Varieties and types
+Sesame seeds (Simsim)	White, brown, black, mixed, hulled, unhulled
+Chia seeds	Black, white
+Sunflower seeds	Black oilseed, striped, hulled
+Groundnuts	Red skin, white skin, Virginia, Spanish, Valencia
+Soybeans	Food-grade, oil-crushing grade
+Pumpkin seeds	Hulled, unhulled
+Flaxseeds	Brown, golden
+Castor seeds	Industrial grade
+Cottonseed	Whole, oil-processing grade
+Rapeseed	Canola, industrial oilseed
+
+11. Nuts
+Product	Varieties and grades
+Macadamia nuts	Raw in-shell, kernels, Styles 0–7
+Cashew nuts	Raw cashew nuts, W180, W210, W240, W320, W450, splits
+Groundnuts	Raw, roasted, blanched, shelled, unshelled
+Shea nuts	Whole, dried, kernels
+Coconuts	Young green, mature brown, dehusked
+Coconut kernels	Fresh, dried, desiccated
+
+12. Tea and herbal infusions
+Product	Varieties and grades
+Black tea	CTC BP1, PF1, PD, D1
+Orthodox tea	Whole leaf, broken leaf, fannings
+Green tea	Whole leaf, loose leaf
+White tea	Specialty white tea
+Purple tea	East African purple tea
+Moringa tea	Loose leaf, powdered
+Hibiscus tea	Dried hibiscus
+Lemongrass tea	Dried leaves
+Ginger tea	Dried ginger, herbal blends
+Coffee leaf tea	Robusta, Arabica, subject to regulatory approval for intended use
+Note	BP1, PF1, PD and D1 are established Ugandan black tea export grades.
+
+13. Dried and dehydrated fruits
+Product	Available forms
+Dried mango	Slices, strips, cubes
+Dried pineapple	Rings, chunks, slices
+Dried banana	Chips, slices, whole dried
+Dried jackfruit	Pieces, chips
+Dried papaya	Slices, cubes
+Dried passion fruit	Powder, dehydrated pulp
+Dried coconut	Flakes, chips, desiccated
+Dried avocado	Powder
+Dried guava	Slices, powder
+Dried tamarind	Whole pods, pulp, blocks
+
+14. Agricultural flours and powders
+Product	Available forms
+Cassava flour	Fine, industrial starch-grade flour
+Banana flour	Green banana flour, matooke flour
+Sweet potato flour	White, orange, purple
+Maize flour	White, yellow, wholemeal
+Millet flour	Finger millet, pearl millet
+Sorghum flour	White, red
+Rice flour	White, brown
+Soy flour	Full-fat, defatted
+Groundnut flour	Full-fat, defatted
+Moringa powder	Leaf powder
+Baobab powder	Fruit pulp powder
+Beetroot powder	Dehydrated beetroot
+Pumpkin powder	Dehydrated pumpkin
+Garlic powder	Fine, granulated
+Onion powder	White, red
+Fruit powders	Mango, pineapple, banana, papaya, passion fruit
+
+15. Natural and edible oils
+Product	Available forms
+Avocado oil	Cold-pressed, virgin, refined
+Sunflower oil	Crude, refined
+Sesame oil	Cold-pressed, refined, toasted
+Groundnut oil	Crude, refined
+Soybean oil	Crude, refined
+Coconut oil	Virgin, refined
+Shea butter	Raw, unrefined, refined, Grade A and B
+Castor oil	Industrial, cosmetic
+Moringa oil	Cold-pressed, cosmetic
+Lemongrass oil	Essential oil
+Eucalyptus oil	Essential oil
+Citronella oil	Essential oil
+
+16. Frozen agricultural products
+Product	Available forms
+Frozen mango	Chunks, cubes, pulp
+Frozen pineapple	Chunks, slices
+Frozen avocado	Halves, chunks, purée
+Frozen passion fruit	Pulp, concentrate
+Frozen jackfruit	Ripe, young green
+Frozen bananas	Whole, sliced
+Frozen matooke	Peeled, whole, sliced
+Frozen cassava	Peeled, cut
+Frozen sweet potatoes	Whole, cubes, fries
+Frozen okra	Whole, sliced
+Frozen French beans	Whole, cut
+Frozen chillies	Whole, chopped
+Frozen vegetables	Mixed vegetables
+Frozen cassava leaves	Whole, chopped, ground
+
+17. Fruit purées, juices and concentrates
+Product	Available forms
+Mango	Purée, pulp, concentrate
+Pineapple	Juice, concentrate, pulp
+Passion fruit	Juice, purée, concentrate
+Guava	Purée, nectar
+Papaya	Purée, pulp
+Banana	Purée, concentrate
+Avocado	Purée, pulp
+Jackfruit	Purée, pulp
+Orange	Juice, concentrate
+Lemon and lime	Juice, concentrate
+Tamarind	Paste, pulp, concentrate
+Sugarcane	Juice, concentrate
+
+18. Honey and natural bee products
+Product	Varieties and types
+Natural honey	Raw, filtered, multifloral
+Forest honey	Wild forest, woodland
+Acacia honey	Single-origin where verified
+Creamed honey	Processed honey
+Beeswax	Raw, filtered, yellow, white
+Propolis	Raw, extract
+Bee pollen	Dried, granulated
+
+19. Animal feed and agricultural by-products
+Product	Available forms
+Maize bran	Bulk feed grade
+Wheat bran	Fine, coarse
+Rice bran	Full-fat, defatted
+Soybean meal	Protein feed grade
+Sunflower cake	Oil extraction cake
+Cottonseed cake	Feed grade
+Groundnut cake	Feed grade
+Cassava chips	Dried, feed grade
+Coffee husks	Dried, industrial grade
+Cocoa husks	Industrial grade
+Sugarcane molasses	Bulk liquid
+Alfalfa	Hay, pellets

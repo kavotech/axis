@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Share image</title>
+<style>
+  @font-face { font-family: Veneer; src: url(/dist/fonts/dbc2e4048e7335de2f3d.woff2) format("woff2"); }
+  @font-face { font-family: TurbinadoPro; src: url(/dist/fonts/cb8c12fb329754029817.woff2) format("woff2"); }
+  @font-face { font-family: "Museo Sans"; font-weight: 500; src: url(/dist/fonts/76a5695ff3a1cbc4c2bf.woff2) format("woff2"); }
+  @font-face { font-family: "Museo Sans"; font-weight: 700; src: url(/dist/fonts/720479fdf1e5706593e9.woff2) format("woff2"); }
+  html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
+  body {
+    background: #610e6b url(/dist/images/bd1b39ab7cb73bf0852e.png) -520px -120px no-repeat;
+    font-family: "Museo Sans", Arial, sans-serif; color: #f7f5e8;
+    display: flex; align-items: center; gap: 56px; padding: 0 80px; box-sizing: border-box; position: relative;
+  }
+  body::after { content: ""; position: absolute; inset: auto 0 0 0; height: 14px; background: #c7d12c; }
+  .logo { width: 430px; height: 430px; flex: none; background: url(/dist/images/punjab-logo.png) center / contain no-repeat; filter: drop-shadow(0 12px 24px rgba(0,0,0,.35)); }
+  .text { flex: 1; }
+  .tag { display: inline-block; font-family: Veneer, sans-serif; font-size: 34px; letter-spacing: .5px; text-transform: uppercase;
+         color: #610e6b; background: #c7d12c; border-radius: 40px; padding: 10px 26px 6px; }
+  h1 { font-family: TurbinadoPro, cursive; font-weight: 400; font-size: 96px; line-height: 80px; margin: 30px 0 26px; color: #f7f5e8; }
+  p { font-size: 28px; line-height: 38px; margin: 0; font-weight: 500; color: #ccaed0; }
+  p strong { color: #f7f5e8; font-weight: 700; }
+</style>
+</head>
+<body>
+  <div class="logo" role="img" aria-label="Punjab Exotic Foods Ltd"></div>
+  <div class="text">
+    <span class="tag">Fresh fruit &amp; vegetable supplier</span>
+    <h1>Fresh produce, delivered daily</h1>
+    <p><strong>Punjab Exotic Foods Ltd</strong><br>New Spitalfields Market, London<br>Daily nationwide delivery</p>
+  </div>
+</body>
+</html>

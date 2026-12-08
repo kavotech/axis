@@ -1,0 +1,24 @@
+{
+  "name": "tools",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "sharp": "^0.33.5",
+    "subset-font": "^2.4.0"
+  },
+  "devDependencies": {
+    "@fontsource/anton": "^5.3.1",
+    "@fontsource/kaushan-script": "^5.3.1",
+    "@fontsource/nunito-sans": "^5.3.1",
+    "playwright-core": "^1.65.2"
+  }
+}

@@ -25,3 +25,6 @@ olympicfruit-full/
 .DS_Store
 *.local
 *.log
+
+# the static website build served by Vercel (public/dist holds its CSS, JS, fonts and photos)
+!public/dist/
