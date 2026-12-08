@@ -125,3 +125,15 @@
     else send('');
   });
 })();
+
+/* Pictures fade in when they have loaded (works with lazy loading) */
+(function () {
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  document.querySelectorAll('main img, footer img').forEach(function (img) {
+    if (img.complete && img.naturalWidth) return; // already there: leave it
+    img.classList.add('axis-fade');
+    var done = function () { img.classList.add('is-loaded'); };
+    img.addEventListener('load', done, { once: true });
+    img.addEventListener('error', done, { once: true });
+  });
+})();

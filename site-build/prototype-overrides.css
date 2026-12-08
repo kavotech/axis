@@ -169,7 +169,7 @@ header nav .axis-menu-icon { display: block; width: 64px; height: auto; margin: 
 /* Homepage hero: clear space between the logo badge and the big hero heading */
 /* the homepage gets the same white header bar as the other pages, so the video starts below the logo */
 @media only screen and (min-width: 768px) {
-  html.home header { height: 200px; background-image: url(/dist/images/header-pattern-light.png), url(/dist/images/header-pattern-light.png) !important; background-position: -684px 0, calc(100% + 684px) 0 !important; background-repeat: no-repeat !important; }
+  html.home header { height: 116px; background-image: url(/dist/images/header-pattern-light.png), url(/dist/images/header-pattern-light.png) !important; background-position: -684px 0, calc(100% + 684px) 0 !important; background-repeat: no-repeat !important; }
 }
 @media only screen and (max-width: 767px) { main .caption-wrapper { padding-top: 24px; } }
 
@@ -182,3 +182,72 @@ header > .container > a.back, header > .container > .back { color: #1f4d2b !impo
 /* privacy consent on the enquiry form */
 .axis-consent label { display: flex; gap: .6rem; align-items: flex-start; font-weight: 400; cursor: pointer; }
 .axis-consent input[type=checkbox] { width: 1.15rem; height: 1.15rem; margin-top: .2rem; flex: none; accent-color: #1f4d2b; }
+
+/* ---------- Compact desktop header: 116px bar, smaller logo, menu and search side by side ---------- */
+@media only screen and (min-width: 768px) {
+  body header { min-height: 116px; padding: 0 !important; }
+  body header > .container { min-height: 116px !important; }
+  html:not(.pef-scrolled) header > .container > .logo { top: 14px; width: 134px; height: 88px; }
+  header .nav-toggle { top: 30px !important; }
+  header .search-toggle, header .search-wrapper { top: 30px !important; right: 165px !important; }
+  header .search-wrapper { right: -480px !important; }
+  header input#search:checked ~ .container .search-wrapper, header .search-wrapper:focus-within { right: 165px !important; }
+  header > .container > a.back { position: absolute; top: 44px; left: 24px; }
+  .pef-scrolled header .nav-toggle, .pef-scrolled header .search-toggle { top: 10px !important; }
+}
+
+/* ---------- Phone header: slim white bar, full logo on the left, menu button on the right ---------- */
+@media only screen and (max-width: 767px) {
+  body { padding-top: 64px; }
+  body header, .home body header, html.home header { height: 64px; padding: 6px 0; box-shadow: 0 1px 0 rgba(31, 77, 43, .08), 0 6px 18px rgba(0, 0, 0, .06); }
+  body header > .container { height: 52px; }
+  body header > .container > .logo, .pef-scrolled body header > .container > .logo {
+    left: 16px; transform: none; width: 112px; height: 52px;
+    background-image: url(/dist/images/axis-logo-full.png) !important; background-position: left center !important; background-size: contain !important;
+  }
+  header .nav-toggle {
+    position: fixed !important; top: 10px !important; right: 12px !important; bottom: auto !important; left: auto !important;
+    height: 44px !important; width: auto !important; min-width: 0 !important; padding: 0 16px !important; font-size: 1.05rem !important;
+    border-radius: 22px !important; z-index: 120; box-shadow: 0 4px 12px rgba(31, 77, 43, .25);
+  }
+  body header label.nav-toggle { padding: 0 46px 0 16px !important; }
+  header .nav-toggle span { display: block; line-height: 44px; white-space: nowrap; }
+  body header label.nav-toggle i { position: absolute !important; right: 14px !important; top: 50% !important; left: auto !important; width: 22px !important; height: 22px !important; margin: 0 !important; transform: translateY(-50%) !important; }
+  body header label.nav-toggle i::before { left: auto !important; right: 0 !important; top: 50% !important; transform: translateY(-50%) !important; font-size: 22px !important; }
+  main .caption-wrapper { padding-top: 0 !important; }
+}
+
+/* ---------- Hero: heading and buttons centred, with an entrance animation ---------- */
+main figure.header .caption-wrapper { text-align: center; margin-left: auto; margin-right: auto; }
+main figure.header .caption-wrapper h1 { text-align: center; }
+main figure.header .caption-wrapper .buttons { display: flex !important; flex-wrap: wrap; justify-content: center; gap: 14px; }
+main figure.header .caption-wrapper .buttons .button { margin: 0 !important; }
+@keyframes axis-rise { from { opacity: 0; transform: translateY(28px); filter: blur(6px); } to { opacity: 1; transform: none; filter: none; } }
+html.js main figure.header .caption-wrapper h1 { animation: axis-rise 1s cubic-bezier(.2, .7, .2, 1) .15s both; }
+html.js main figure.header .caption-wrapper .buttons { animation: axis-rise .9s cubic-bezier(.2, .7, .2, 1) .55s both; }
+@keyframes axis-hint { 0%, 100% { transform: translate(-50%, 0); opacity: .9; } 50% { transform: translate(-50%, 8px); opacity: .5; } }
+
+/* ---------- More motion ---------- */
+/* pictures fade in as they arrive (no hard pop-in while lazy loading) */
+html.js img.axis-fade { opacity: 0; transition: opacity .6s ease, transform .5s ease; }
+html.js img.axis-fade.is-loaded { opacity: 1; }
+/* cards lift on hover */
+.axis-card, .axis-cat, main .category-slider__slide { transition: transform .35s cubic-bezier(.2, .7, .2, 1), box-shadow .35s ease; }
+.axis-card:hover, .axis-cat:hover { transform: translateY(-6px); box-shadow: 0 16px 30px rgba(31, 77, 43, .14); }
+main .category-slider__slide:hover { transform: translateY(-6px); }
+.axis-card:hover .axis-card__img img, .axis-cat:hover .axis-cat__img img { transform: scale(1.06); }
+.axis-card__img img, .axis-cat__img img { transition: transform .5s ease; }
+.axis-card__more i, .axis-cat__count i { display: inline-block; transition: transform .25s ease; }
+.axis-card:hover .axis-card__more i, .axis-cat:hover .axis-cat__count i { transform: translateX(5px); }
+/* buttons: soft shine sweep on hover */
+main .button, .pef-cookies .button { position: relative; overflow: hidden; }
+main .button::after, .pef-cookies .button::after { content: ""; position: absolute; top: 0; left: -75%; width: 50%; height: 100%; background: linear-gradient(120deg, transparent, rgba(255, 255, 255, .35), transparent); transform: skewX(-20deg); transition: left .6s ease; pointer-events: none; }
+main .button:hover::after, .pef-cookies .button:hover::after { left: 125%; }
+/* header logo eases in */
+@keyframes axis-drop { from { opacity: 0; transform: translateY(-12px); } to { opacity: 1; transform: none; } }
+html.js:not(.pef-scrolled) header > .container > .logo { animation: axis-drop .7s ease both; }
+@media (prefers-reduced-motion: reduce) {
+  html.js main figure.header .caption-wrapper h1, html.js main figure.header .caption-wrapper .buttons, html.js header > .container > .logo { animation: none !important; }
+  html.js img.axis-fade { opacity: 1 !important; transition: none; }
+  .axis-card, .axis-cat, main .category-slider__slide, main .button::after { transition: none !important; }
+}

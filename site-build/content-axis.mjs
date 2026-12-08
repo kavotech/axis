@@ -781,7 +781,11 @@ function enhancements($) {
   }
   // fonts used above the fold start downloading immediately
   $('head').prepend(FONT_PRELOAD.map((f) => `\n    <link rel="preload" as="font" type="font/woff2" href="/dist/fonts/${f}" crossorigin>`).join(''));
-  $('main img').slice(0, 2).attr('fetchpriority', 'high').removeAttr('loading');
+  // Image loading: everything waits until it is near the screen, except the first picture of a page
+  // without a hero video (that one is above the fold, so it loads first).
+  $('img').each((_, el) => { const $i = $(el); if (!$i.closest('header').length) $i.attr('loading', 'lazy'); $i.attr('decoding', 'async'); });
+  if (!$('figure.header video').length) $('main img').slice(0, 1).attr('fetchpriority', 'high').removeAttr('loading');
+  else $('main img').removeAttr('fetchpriority');
   $('header > .container').prepend('<div class="pef-bar" aria-hidden="true"></div>');
   // Axis icon at the foot of the open menu
   $('header .nav-wrapper > nav').append('<img class="axis-menu-icon" src="/dist/images/axis-icon.png" alt="" width="64" height="58" loading="lazy">');
