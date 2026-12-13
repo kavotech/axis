@@ -122,7 +122,7 @@ const ALL_LEADERS: Leader[] = [
  * Leaders temporarily hidden from the whole website (pages, footer, contact
  * directory, sitemap). Remove a slug from this list to show that person again.
  */
-export const HIDDEN_LEADERS: string[] = ["oliver-alinaitwe", "micah-bamutura"];
+export const HIDDEN_LEADERS: string[] = [];
 
 export const LEADERS: Leader[] = ALL_LEADERS.filter((l) => !HIDDEN_LEADERS.includes(l.slug));
 

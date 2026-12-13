@@ -16,6 +16,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.axisagro.co.uk/en/about-us/our-directors/micah-bamutura.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://www.axisagro.co.uk/images/leaders/micah-bamutura.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.axisagro.co.uk/en/about-us/our-directors/oliver-alinaitwe.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://www.axisagro.co.uk/images/leaders/oliver-alinaitwe.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.axisagro.co.uk/en/about-us/our-directors.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://www.axisagro.co.uk/images/leaders/oliver-alinaitwe-square.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.axisagro.co.uk/images/leaders/micah-bamutura-square.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.axisagro.co.uk/en/about-us/our-story.html</loc>
     <lastmod>2026-12-08</lastmod>
     <priority>0.7</priority>

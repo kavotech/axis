@@ -4,12 +4,15 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { addLeaders } from './leaders.mjs';
 
 const TOOLS = path.dirname(fileURLToPath(import.meta.url));
 const SRC = path.resolve(TOOLS, process.argv[2] || 'release');
 const PUB = path.resolve(TOOLS, '..', 'public');
 const SITE = 'https://www.axisagro.co.uk';
 const today = new Date().toISOString().slice(0, 10);
+
+addLeaders(SRC); // Our directors and the director profile pages, with their links
 
 const pages = [];
 (function walk(d) {

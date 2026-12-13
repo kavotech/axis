@@ -36,6 +36,8 @@ const nextConfig: NextConfig = {
       { source: "/about", destination: "/en/about-us.html", permanent: true },
       { source: "/about.html", destination: "/en/about-us.html", permanent: true },
       { source: "/company", destination: "/en/about-us.html", permanent: true },
+      { source: "/company/directors", destination: "/en/about-us/our-directors.html", permanent: true },
+      { source: "/company/directors/:slug(oliver-alinaitwe|micah-bamutura)", destination: "/en/about-us/our-directors/:slug.html", permanent: true },
       { source: "/company/:path*", destination: "/en/about-us.html", permanent: true },
       { source: "/contact", destination: "/en/contact.html", permanent: true },
       { source: "/contact.html", destination: "/en/contact.html", permanent: true },
